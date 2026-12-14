@@ -8,6 +8,7 @@ public class Matrix
 	{
 		int	value;
 		int amount;
+		
 	}
 
 	public static void main(String[] args) 
@@ -165,5 +166,6 @@ public class Matrix
 		}
 		return ;
 	}
+
 
 }
